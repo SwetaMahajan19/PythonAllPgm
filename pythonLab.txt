@@ -1,0 +1,211 @@
+
+Page
+6
+/
+6
+Python Programming Lab Manual
+
+Lab1: Introduction to Python
+1. What is Python?
+2. List the features of python programming language?
+3. State whether True or False. In case , the statement is FALSE suggest the correct answer.
+a) Python is a statically typed language
+b) Python is both procedural as well as Object Oriented Language
+c) Python is cross O.S compatible and portable
+d) Python can be used for WEB Development using Django Framework
+e) Pandas is a Python library used for working with data sets.
+4. How to install additional library required by the Python Program?
+5. Define Data Science in simple words.
+
+Lab2: Python installation
+Set up development environment for working with Python.
+1) Download Python from (https://www.python.org/downloads/)
+
+Once the download is complete, run the installer program.
+3)On Windows , it will typically be a .exe file .
+4)Install Python by double clicking the installer.
+
+Python Lab Manual | Page 2
+After installation is complete, confirm the installation.
+6) To do so, open Windows command prompt and type the “python” and press enter.
+7) Check Pip
+• pip --version
+• pip list
+• python -m pip install --upgrade pip
+• pip install package_name
+7) To open default code editor , Go to windows START menu and type IDLE and click Open to
+launch IDLE editor.
+• 8) Alternatively you can also use install VS Code editor. Post installation, launch Visual Studio
+code. Click on “Extensions” on the left vertical tool bar of VS Code. Search for Python Debugger
+from Microsoft and install it. Now VS Code is ready for writing and executing Python programs.
+
+Python Lab Manual | Page 3
+Lab3: Python Programming Basics – Part I II and Part II
+1) List various data types in Python. Write code to illustrate the use of each data type.
+2) Write code to find area of a right angled triangle? (0.5 *base * height) based on the input base and
+height. Ensure that the Output is printed using various syntaxes of print() in Python.
+3) Write Python code to calculate salary details and print the details as below. The DA is 5% of Salary, HRA
+if 3% of Salary, PF-750, It is deducted as 7% of the salary. Calculate Gross=Salary + HRA + DA
+While the Net_Salary= gross – PF - IT
+Print the Output as below
+Employee Name : ABC
+Designation : Team Lead
+Department – Development
+Salary – 50000
+DA-.......... HRA-....... IT-......... PF - ........
+NET Salary - ...............
+Note : Here the ..... represents the calculated amounts.
+4) Calculate and display the area , diameter and circumference of a Circle. . Ensure that the Output is well
+formatted using any of the best fit syntax of print() in Python.
+5) Write Python code to Input the following Details
+Student Full Name, marks of Maths , English and Science.
+Calculate the Total and Average Marks
+The details should be printed as belos
+Student Name -.......................
+Marks : Maths -........... English - ................ Science - ...............
+Total - ..................... Average - .............
+Lab4: Handling Strings in Python
+1) Write a Python code to
+a) Count the number of non-vowel characters in the string.
+b) Calculate the length of the input string without using any built-in functions or features Of Python.
+c) Count the number of words in a given string
+d) To convert the input string in capital letters and vice-versa
+e) To check if a given word is present in the input string
+Lab5: Python data types Part-2 List, Tuple,Sets, Dictionary
+Solve all the given exercises without using the Python built-in functions for above data types
+1) Write a Python program to sum all the items in a list.
+2) Write a Python program to remove duplicates from a list.
+3) To check if a given element is available in the list of strings.
+4) To find how many times an element occurs in the given List
+5) Write a Python Program to create a dictionary of at least 5 elements and display them
+
+Python Lab Manual | Page 4
+6) Python program to Find the size of a Tuple
+7) Python – Maximum and Minimum K elements in Tuple
+8) Consider the below given List and find produce a new list that presents the sum of all elements in each
+row . Example the code after using the below list should products [6,15,24]
+matrix = [
+[1, 2, 3],
+[4, 5, 6],
+[7, 8, 9]
+]
+Note : Use exception handling wherever necessary
+
+Lab6: Functions , Modules and Packages in Python
+1) Create a user defined function that
+a. Accepts length and breadth and calculates the area o rectangle and returns the same. The
+programs should have well defined inputs and outputs. Use exception handling her to avoid run
+time exceptions
+b. Accepts the radius of a circle and calculates area, diameter and circumference of a circle. The
+function should all these multiple values. Use exception handling her to avoid run time
+exceptions
+c. Create a function that accepts the list of numbers that vary in each call, as input and produces a
+new list that holds the square of each element in the list. Use exception handling her to avoid
+run time exceptions
+d. Accepts a string in any character case and determine the no of words in a given input string
+e. Accepts varying number of numerical values as parameters and returns their sum and average .
+f. Create a Module name “GeometricalShapes” that holds multiple functions to calculate the area
+os a Square, Rectangle and Circle Note : Use exception handling wherever necessary.
+g. Create a Package named Conversions. In this package,
+Create a module named temperatures that has functions
+1) named convert_C_to_F() for converting Celsius temperature to Fahrenheit temperature
+2) named convert_F_to_C() Fahrenheit to Celsius temperature.
+Create a module named Convert_Units that has functions
+1) named convert_km_to_ms() for converting Kms to meters
+2) named convert_to_hours for converting minutes to hours
+Create a python program to use above packages and its modules
+
+Python Lab Manual | Page 5
+
+Lab7: Object Oriented Programming part I and Part II
+1) Define a class Course that has provision that helps in holding the course such CourseAbbrviation,Course
+
+Name, Course technology, start date, fees, venue. Example ANG, Angular FE, Frontend SPA, 20-Jan-
+2025,1200.
+
+2) Create a class participant that inherits from the above Class . This class has its own features such as
+enrollement_no, fullname, gender, contact_no.
+3) Create a class calculator with methods of adding, subtracting, multiply, and divide and use it perform
+calculations.
+4) Create an Abstract Class name Details. It should have an abstract that displays details. Create a 2 child
+class that implements the abstract class.
+5) Write Python class to illustrate the use of Instance variables , instance methods along with class variable
+and methods.
+Note : Use exception handling wherever necessary
+
+Lab8: Exception handling in Python
+1) Define a function to calculate the area of a rectangle. This function receives two inputs such as length
+and breadth of a rectangle. Write the necessary code for handle exceptions exception if the inputs are
+not valid numerical values/integers
+2) Accepts the radius of a circle and calculates area, diameter and circumference of a circle. The function
+should all these multiple values. Use custom exception handling her to avoid run time exceptions.
+3) For the Q.2 ,write a custom exception handler class to ensure that only positive values are input as a
+value for circle radius
+
+Lab9: File handling in Python
+1) Write a python program to
+a. To read the entire text file and display its content.
+b. To append to the existing to the text file.
+c. Accept count the no of lines in a file.
+d. To count how many times a given input word occurs in a text file
+e. To list all sub directories and files for a given folder.
+Lab9: Database handling in Python
+1) Create Stu_Info database. Create Student table with the columns as below
+a. RegNo – number , auto generated and primary key,
+b. Name – character data
+c. Gender – character data
+
+Python Lab Manual | Page 6
+
+d. Degree – character data
+e. Passing_Year – example 2024
+f. Create a stored procedure sp_getByRegNo() . It take Regno as inputs and finds the desired
+matching student.
+2) Write a Python program to
+a. read all rows from the
+b. Insert a row in the table
+c. Filter a student based on the RegNo using stored procedure
+d. Execute the above created stored procedure via Python Code.
+
+Lab10: Advanced language Features
+1) Write a program In Python to find whether the input contains only alphabets either capital or small
+or it alphanumeric only. Example
+print(“Apple is red in color")) #this is wrong string
+print(Python_Exercises_1")) #this is right string
+2) To find all words starting with the letter "a" in a given string: Example
+"Apple is a fruit, and apricot is another one and Almond is a dry fruit."
+Output :
+Words starting with 'a' or 'A': ['Apple', 'a', 'and', 'apricot', 'another', 'and', 'almond', 'a']
+3) Consider the list give below. Extract all positive elements from the list, suing list comprehension
+syntax.
+linums=[12,-4,75,-35,-92,121,500,-235]
+4) Consider the list give below. filter the below list t obtain a new list that contains only scripting
+language. languages = ['javascript', 'typescript', 'python','golang','vbscript']
+# Output: ['javascript', 'typescript', 'vbscript']
+5) Create a decorator name “@capitalcase_decorator” that when applied to any function converts the
+string parameter of the target function to an uppercase letters.
+6) Using the list given below write a python program to find the square of each element in the list.
+numlist=[3,5,7,4,11,8].
+7) Using the list given below write a Python program to find all the names that start with letter ‘R’.
+Names = [“Arnavi”,”Raghav”,”Vrushabh”,”Rudransh”,”Reeva”,”Emma”,”Maira”]
+For solving lab 6 and lab 7 use the correct built-in functions covered in this particular Topic
+That’s all folks. After completion of this lab , you have learnt to implement Python concepts such as
+Python variable, sequence data types, control structure, loops, Lists, Dictionaries, user defined
+functions , modules, Exception Handling , Regular expressions , Decorators, iterators, List
+comprehensions, File handling and Database data handling using Python.
+That’s all folks......!! ☺ At the end of this lab manual now, you have equipped yourself with all the
+Page 1 of 6React JS Lab Manual | Page 1Python Programming Lab ManualLab1: Introduction to Python1. What is Python?2. List the features of python programming language?3. State whether True or False. In case , the statement is FALSE suggest the correct answer.a) Python is a statically typed languageb) Python is both procedural as well as Object Oriented Languagec) Python is cross O.S compatible and portabled) Python can be used for WEB Development using Django Frameworke) Pandas is a Python library used for working with data sets.4. How to install additional library required by the Python Program?5. Define Data Science in simple words.Lab2: Python installationSet up development environment for working with Python.1) Download Python from (https://www.python.org/downloads/)Once the download is complete, run the installer program.3)On Windows , it will typically be a .exe file .4)Install Python by double clicking the installer.
+Page 1 of 6
+Page 2 of 6Python Lab Manual | Page 2After installation is complete, confirm the installation.6) To do so, open Windows command prompt and type the “python” and press enter.7) Check Pip• pip --version• pip list• python -m pip install --upgrade pip• pip install package_name7) To open default code editor , Go to windows START menu and type IDLE and click Open tolaunch IDLE editor.• 8) Alternatively you can also use install VS Code editor. Post installation, launch Visual Studiocode. Click on “Extensions” on the left vertical tool bar of VS Code. Search for Python Debuggerfrom Microsoft and install it. Now VS Code is ready for writing and executing Python programs.
+Page 2 of 6
+Page 3 of 6Python Lab Manual | Page 3Lab3: Python Programming Basics – Part I II and Part II1) List various data types in Python. Write code to illustrate the use of each data type.2) Write code to find area of a right angled triangle? (0.5 *base * height) based on the input base andheight. Ensure that the Output is printed using various syntaxes of print() in Python.3) Write Python code to calculate salary details and print the details as below. The DA is 5% of Salary, HRAif 3% of Salary, PF-750, It is deducted as 7% of the salary. Calculate Gross=Salary + HRA + DAWhile the Net_Salary= gross – PF - ITPrint the Output as belowEmployee Name : ABCDesignation : Team LeadDepartment – DevelopmentSalary – 50000DA-.......... HRA-....... IT-......... PF - ........NET Salary - ...............Note : Here the ..... represents the calculated amounts.4) Calculate and display the area , diameter and circumference of a Circle. . Ensure that the Output is wellformatted using any of the best fit syntax of print() in Python.5) Write Python code to Input the following DetailsStudent Full Name, marks of Maths , English and Science.Calculate the Total and Average MarksThe details should be printed as belosStudent Name -.......................Marks : Maths -........... English - ................ Science - ...............Total - ..................... Average - .............Lab4: Handling Strings in Python1) Write a Python code toa) Count the number of non-vowel characters in the string.b) Calculate the length of the input string without using any built-in functions or features Of Python.c) Count the number of words in a given stringd) To convert the input string in capital letters and vice-versae) To check if a given word is present in the input stringLab5: Python data types Part-2 List, Tuple,Sets, DictionarySolve all the given exercises without using the Python built-in functions for above data types1) Write a Python program to sum all the items in a list.2) Write a Python program to remove duplicates from a list.3) To check if a given element is available in the list of strings.4) To find how many times an element occurs in the given List5) Write a Python Program to create a dictionary of at least 5 elements and display them
+Page 3 of 6
+Page 4 of 6Python Lab Manual | Page 46) Python program to Find the size of a Tuple7) Python – Maximum and Minimum K elements in Tuple8) Consider the below given List and find produce a new list that presents the sum of all elements in eachrow . Example the code after using the below list should products [6,15,24]matrix = [[1, 2, 3],[4, 5, 6],[7, 8, 9]]Note : Use exception handling wherever necessaryLab6: Functions , Modules and Packages in Python1) Create a user defined function thata. Accepts length and breadth and calculates the area o rectangle and returns the same. Theprograms should have well defined inputs and outputs. Use exception handling her to avoid runtime exceptionsb. Accepts the radius of a circle and calculates area, diameter and circumference of a circle. Thefunction should all these multiple values. Use exception handling her to avoid run timeexceptionsc. Create a function that accepts the list of numbers that vary in each call, as input and produces anew list that holds the square of each element in the list. Use exception handling her to avoidrun time exceptionsd. Accepts a string in any character case and determine the no of words in a given input stringe. Accepts varying number of numerical values as parameters and returns their sum and average .f. Create a Module name “GeometricalShapes” that holds multiple functions to calculate the areaos a Square, Rectangle and Circle Note : Use exception handling wherever necessary.g. Create a Package named Conversions. In this package,Create a module named temperatures that has functions1) named convert_C_to_F() for converting Celsius temperature to Fahrenheit temperature2) named convert_F_to_C() Fahrenheit to Celsius temperature.Create a module named Convert_Units that has functions1) named convert_km_to_ms() for converting Kms to meters2) named convert_to_hours for converting minutes to hoursCreate a python program to use above packages and its modules
+Page 4 of 6
+Page 5 of 6Python Lab Manual | Page 5Lab7: Object Oriented Programming part I and Part II1) Define a class Course that has provision that helps in holding the course such CourseAbbrviation,CourseName, Course technology, start date, fees, venue. Example ANG, Angular FE, Frontend SPA, 20-Jan- 2025,1200.2) Create a class participant that inherits from the above Class . This class has its own features such asenrollement_no, fullname, gender, contact_no.3) Create a class calculator with methods of adding, subtracting, multiply, and divide and use it performcalculations.4) Create an Abstract Class name Details. It should have an abstract that displays details. Create a 2 childclass that implements the abstract class.5) Write Python class to illustrate the use of Instance variables , instance methods along with class variableand methods.Note : Use exception handling wherever necessaryLab8: Exception handling in Python1) Define a function to calculate the area of a rectangle. This function receives two inputs such as lengthand breadth of a rectangle. Write the necessary code for handle exceptions exception if the inputs arenot valid numerical values/integers2) Accepts the radius of a circle and calculates area, diameter and circumference of a circle. The functionshould all these multiple values. Use custom exception handling her to avoid run time exceptions.3) For the Q.2 ,write a custom exception handler class to ensure that only positive values are input as avalue for circle radiusLab9: File handling in Python1) Write a python program toa. To read the entire text file and display its content.b. To append to the existing to the text file.c. Accept count the no of lines in a file.d. To count how many times a given input word occurs in a text filee. To list all sub directories and files for a given folder.Lab9: Database handling in Python1) Create Stu_Info database. Create Student table with the columns as belowa. RegNo – number , auto generated and primary key,b. Name – character datac. Gender – character data
+Page 5 of 6
+Page 6 of 6Python Lab Manual | Page 6d. Degree – character datae. Passing_Year – example 2024f. Create a stored procedure sp_getByRegNo() . It take Regno as inputs and finds the desiredmatching student.2) Write a Python program toa. read all rows from theb. Insert a row in the tablec. Filter a student based on the RegNo using stored procedured. Execute the above created stored procedure via Python Code.Lab10: Advanced language Features1) Write a program In Python to find whether the input contains only alphabets either capital or smallor it alphanumeric only. Exampleprint(“Apple is red in color")) #this is wrong stringprint(Python_Exercises_1")) #this is right string2) To find all words starting with the letter "a" in a given string: Example"Apple is a fruit, and apricot is another one and Almond is a dry fruit."Output :Words starting with 'a' or 'A': ['Apple', 'a', 'and', 'apricot', 'another', 'and', 'almond', 'a']3) Consider the list give below. Extract all positive elements from the list, suing list comprehensionsyntax.linums=[12,-4,75,-35,-92,121,500,-235]4) Consider the list give below. filter the below list t obtain a new list that contains only scriptinglanguage. languages = ['javascript', 'typescript', 'python','golang','vbscript']# Output: ['javascript', 'typescript', 'vbscript']5) Create a decorator name “@capitalcase_decorator” that when applied to any function converts thestring parameter of the target function to an uppercase letters.6) Using the list given below write a python program to find the square of each element in the list.numlist=[3,5,7,4,11,8].7) Using the list given below write a Python program to find all the names that start with letter ‘R’.Names = [“Arnavi”,”Raghav”,”Vrushabh”,”Rudransh”,”Reeva”,”Emma”,”Maira”]For solving lab 6 and lab 7 use the correct built-in functions covered in this particular TopicThat’s all folks. After completion of this lab , you have learnt to implement Python concepts such asPython variable, sequence data types, control structure, loops, Lists, Dictionaries, user definedfunctions , modules, Exception Handling , Regular expressions , Decorators, iterators, Listcomprehensions, File handling and Database data handling using Python.That’s all folks......!! ☺ At the end of this lab manual now, you have equipped yourself with all theessentials skills and concepts of Python programming.
+Page 6 of 6
+Find in document
+Python_LabManual.pdf
+Page 5 of 6 Page 6 of 6
